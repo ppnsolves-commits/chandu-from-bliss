@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Market Survey Form - Bliss Godrej</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <div class="header-top">
+                <a href="/admin.html" class="admin-link">Admin Panel</a>
+            </div>
+            <h1>Customer Market Survey Form</h1>
+            <p class="subtitle">Market survey to understand customer pain-points and preferences for upcoming projects</p>
+        </div>
+
+        <form id="surveyForm" class="survey-form">
+            <!-- Personal Information Section -->
+            <div class="form-section">
+                <h2 class="section-title">Personal Information</h2>
+                
+                <div class="form-group">
+                    <label for="name">Name <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number <span class="required">*</span></label>
+                        <input type="tel" id="mobile" name="mobile" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telephone">Telephone</label>
+                        <input type="tel" id="telephone" name="telephone">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+            </div>
+
+            <!-- Address Section -->
+            <div class="form-section">
+                <h2 class="section-title">Address Details</h2>
+                
+                <div class="form-group">
+                    <label for="resident_status">Resident Status <span class="required">*</span></label>
+                    <select id="resident_status" name="resident_status" required>
+                        <option value="">Select...</option>
+                        <option value="Indian">Indian</option>
+                        <option value="NRI">NRI</option>
+                    </select>
+                </div>
+
+                <div class="address-block">
+                    <h3>Contact Address</h3>
+                    <div class="form-group">
+                        <label for="contact_address">Address</label>
+                        <textarea id="contact_address" name="contact_address" rows="3"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact_city">City</label>
+                            <input type="text" id="contact_city" name="contact_city">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact_pincode">Pin Code</label>
+                            <input type="text" id="contact_pincode" name="contact_pincode">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact_state">State</label>
+                            <input type="text" id="contact_state" name="contact_state">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact_country">Country</label>
+                            <input type="text" id="contact_country" name="contact_country" value="India">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="address-block">
+                    <h3>Permanent Address</h3>
+                    <div class="form-group">
+                        <label for="permanent_address">Address</label>
+                        <textarea id="permanent_address" name="permanent_address" rows="3"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="permanent_city">City</label>
+                            <input type="text" id="permanent_city" name="permanent_city">
+                        </div>
+                        <div class="form-group">
+                            <label for="permanent_pincode">Pin Code</label>
+                            <input type="text" id="permanent_pincode" name="permanent_pincode">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="permanent_state">State</label>
+                            <input type="text" id="permanent_state" name="permanent_state">
+                        </div>
+                        <div class="form-group">
+                            <label for="permanent_country">Country</label>
+                            <input type="text" id="permanent_country" name="permanent_country" value="India">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KYC Details Section -->
+            <div class="form-section">
+                <h2 class="section-title">KYC Details</h2>
+                
+                <div class="form-group">
+                    <label for="pan">PAN Number</label>
+                    <input type="text" id="pan" name="pan" maxlength="10" style="text-transform: uppercase;">
+                </div>
+
+                <div class="form-group">
+                    <label for="aadhaar">Aadhaar Number</label>
+                    <input type="text" id="aadhaar" name="aadhaar" maxlength="12">
+                </div>
+
+                <div class="form-group">
+                    <label for="passport">Passport Number (if NRI Citizen)</label>
+                    <input type="text" id="passport" name="passport">
+                </div>
+
+                <div class="form-group">
+                    <label for="other_proof">Any Other Address Proof</label>
+                    <input type="text" id="other_proof" name="other_proof">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kyc_attached">KYC Details Attached</label>
+                        <select id="kyc_attached" name="kyc_attached">
+                            <option value="">Select...</option>
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="photo_attached">Photograph Attached</label>
+                        <select id="photo_attached" name="photo_attached">
+                            <option value="">Select...</option>
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Details Section -->
+            <div class="form-section">
+                <h2 class="section-title">Professional Details</h2>
+                
+                <div class="form-group">
+                    <label>Profession <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="radio" name="profession" value="Business" required>
+                            <span>Business</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="profession" value="Service">
+                            <span>Service</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="profession" value="Professional">
+                            <span>Professional</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="profession" value="Retired">
+                            <span>Retired</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="profession" value="Other">
+                            <span>Other</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="company_name">Company Name</label>
+                    <input type="text" id="company_name" name="company_name">
+                </div>
+
+                <div class="form-group">
+                    <label for="work_location">Work Location</label>
+                    <input type="text" id="work_location" name="work_location">
+                </div>
+            </div>
+
+            <!-- Purchase Purpose Section -->
+            <div class="form-section">
+                <h2 class="section-title">Purchase Purpose</h2>
+                
+                <div class="form-group">
+                    <label>What would be your purpose of purchase? <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="radio" name="purchase_purpose" value="Self Use" required>
+                            <span>Self Use</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="purchase_purpose" value="Investment">
+                            <span>Investment</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="radio" name="purchase_purpose" value="Both">
+                            <span>Both</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typology Pricing Section -->
+            <div class="form-section">
+                <h2 class="section-title">Typology Selection</h2>
+                <p class="info-text">Select your preferred typology:</p>
+                
+                <div class="form-group">
+                    <label for="typology_selection">Preferred Typology <span class="required">*</span></label>
+                    <select id="typology_selection" name="typology_selection" required>
+                        <option value="">Select Typology...</option>
+                        <option value="2 BHK Premium (~1050 sq. ft.)">2 BHK Premium (~1050 sq. ft.)</option>
+                        <option value="2 BHK Luxe (~1200 sq. ft.)">2 BHK Luxe (~1200 sq. ft.)</option>
+                        <option value="3 BHK Premium (~1600 sq. ft.)">3 BHK Premium (~1600 sq. ft.)</option>
+                        <option value="3 BHK Luxe (~1750 sq. ft.)">3 BHK Luxe (~1750 sq. ft.)</option>
+                    </select>
+                </div>
+                <p class="note-text">
+                    <strong>*Terms and Conditions:</strong> The prices considered above would be excluding GST, 
+                    Advance Maintenance, Sinking Funds and Stamp Duty charges. The above prices might vary based on the series chosen.
+                </p>
+            </div>
+
+            <!-- Unit Preference Section -->
+            <div class="form-section">
+                <h2 class="section-title">Unit Preference</h2>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="unit_preference">Unit Preference</label>
+                        <select id="unit_preference" name="unit_preference">
+                            <option value="">Select...</option>
+                            <option value="2 BHK Premium">2 BHK Premium</option>
+                            <option value="2 BHK Luxe">2 BHK Luxe</option>
+                            <option value="3 BHK Premium">3 BHK Premium</option>
+                            <option value="3 BHK Luxe">3 BHK Luxe</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="floor_band">Floor Band</label>
+                        <select id="floor_band" name="floor_band">
+                            <option value="">Select...</option>
+                            <option value="Lower (1-5)">Lower (1-5)</option>
+                            <option value="Middle (6-10)">Middle (6-10)</option>
+                            <option value="Upper (11-15)">Upper (11-15)</option>
+                            <option value="Top (16+)">Top (16+)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-actions">
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span class="btn-text">Submit Form</span>
+                    <span class="btn-loader" style="display: none;">Submitting...</span>
+                </button>
+                <div class="powered-by">
+                    <p>Powered by <a href="https://spotwebs.in/" target="_blank" rel="noopener noreferrer">Spotwebs</a></p>
+                </div>
+            </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="thankyou-wrapper" style="display: none;">
+            <!-- Animated Spotwebs Background Pattern -->
+            <div class="spotwebs-bg">
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+                <div class="spotwebs-text">Spotwebs</div>
+            </div>
+            
+            <!-- Glassmorphism Thank You Card -->
+            <div class="thankyou-container">
+                <h1>Thank You!</h1>
+                <p>Your form has been submitted successfully</p>
+                <small>We will get back to you soon</small>
+                <div class="thankyou-buttons">
+                    <button onclick="location.reload()" class="thankyou-btn">Submit Another Form</button>
+                    <a href="https://spotwebs.in/" target="_blank" rel="noopener noreferrer" class="spotwebs-btn">Visit Spotwebs</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Error Message -->
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <div class="error-content">
+                <h2>Submission Failed</h2>
+                <p id="errorText"></p>
+                <button onclick="document.getElementById('errorMessage').style.display='none'" class="btn-secondary">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
